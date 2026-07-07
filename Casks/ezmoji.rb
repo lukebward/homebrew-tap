@@ -1,6 +1,6 @@
 cask "ezmoji" do
-  version "1.0.0"
-  sha256 "7c97a0a91cf5111b96b20c44f2670ad1d91b9143ae25ab5f9ab5bcd1a093fce0"
+  version "1.0.1"
+  sha256 "f5546f83f87a19645acd2b8eaf234e74cc37a84ba748d92063d8fcaa8dbc6542"
 
   url "https://github.com/lukebward/Ezmoji/releases/download/v#{version}/Ezmoji-#{version}.zip"
   name "Ezmoji"
